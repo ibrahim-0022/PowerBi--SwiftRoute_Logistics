@@ -10,7 +10,7 @@ It includes four major analytical sections: **Overview, Hub Performance, Driver 
 
 ## 📸 Dashboard Preview
 
-![PowerBi--SwiftRoute_Logistics](./Dashboard/Screenshot/Dashboard.png)
+![SwiftRoute Logistics Project](./Dashboard/Screenshot/Dashboard.PNG)
 
 
 ## 🎯 Project Objectives
