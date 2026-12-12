@@ -2,11 +2,11 @@
 
 ## 📌 Project Overview
 
-The **SwiftRoute Logistics Dashboard** is an interactive business intelligence dashboard designed to monitor and analyse logistics operations, delivery performance, hub efficiency, driver performance, and vehicle utilization.
+The **SwiftRoute Logistics Dashboard** is an interactive business intelligence dashboard developed using Microsoft Power BI to monitor and analyse logistics operations, order trends, delivery performance, hub efficiency, driver performance, and vehicle utilization.
 
-The dashboard provides actionable insights into key operational metrics, helping management evaluate business performance, identify operational bottlenecks, and make data-driven decisions.
+The dashboard provides actionable insights into key operational metrics, helping management evaluate business performance, identify operational bottlenecks, monitor order volumes, and make data-driven decisions.
 
-It includes four major analytical sections: **Overview, Hub Performance, Driver Performance, and Vehicle Performance.**
+It covers four major analytical areas: **Order Analysis, Hub Performance, Driver Performance, and Vehicle Performance**, providing a comprehensive view of logistics operations.
 
 ## 📸 Dashboard Preview
 
