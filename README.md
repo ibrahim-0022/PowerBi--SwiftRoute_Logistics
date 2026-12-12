@@ -143,7 +143,6 @@ SwiftRoute Logistics Dashboard/
     └── Vehicles.csv
 ```
 
-*Note: Update the file names and folder structure according to the files uploaded to your GitHub repository.*
 
 ## 👨‍💻 Author - Ibrahim
 
